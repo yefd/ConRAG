@@ -2,7 +2,7 @@
 
 ![ConRAG overview](assets/intro.png)
 
-The official Github repository for paper ConRAG.
+The official Github repository for paper [ConRAG](https://doi.org/10.1145/3847108).
 
 ## Abstract
 
@@ -114,3 +114,17 @@ For HotpotQA, 2Wiki, and MuSiQue datasets, refer to the [scripts/conrag](scripts
 
 For the baselines in our experiments, refer to the [scripts/baselines](scripts/baselines) folder for specific commands to train ConRAG.
 
+## Citation
+
+```bibtex
+@article{Ye2026ConRAG,
+  title      = {Enabling Retriever-{LLM} Connection across the Semantic Gap in Retrieval-Augmented Generation},
+  author     = {Ye, Fuda and Li, Shuangyin and Zhang, Yongqi and Chen, Lei and Qu, Shaobing},
+  journal    = {ACM Trans. Knowl. Discov. Data},
+  year       = {2026},
+  volume     = {20},
+  number     = {9},
+  articleno  = {136},
+  doi        = {10.1145/3847108}
+}
+```
